@@ -28,9 +28,9 @@ def ler_dados_cliente():
 
     print(" =\n Exebindo os Dados = ")
     for dados in lista_cliente:
-        print(f"Nome:{dados.nome}")
-        print(f"idade:{dados.idade}")
-        print(f"altura:{dados.altura}")
+        print(f"Nome:{novo_cliente.nome}")
+        print(f"idade:{novo_cliente.idade}")
+        print(f"altura:{novo_cliente.altura}")
         print("========================")
 
 for i in range(2):
