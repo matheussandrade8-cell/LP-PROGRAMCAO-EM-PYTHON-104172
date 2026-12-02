@@ -8,6 +8,27 @@
 body{
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     font-size: 17.5px;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeJY4Ax0MSj4D5dVi7PI7vy63TYY6tXGsmtCpesFDmFQ&s=10);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+.body-pagina-1{
+        background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeJY4Ax0MSj4D5dVi7PI7vy63TYY6tXGsmtCpesFDmFQ&s=10);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    }
+
+.body-pagina-2{
+        background-image: url(https://m.media-amazon.com/images/S/pv-target-images/1edbd106339e018b83946290b33ad6f001b91efce128333c098e33a3d24b7fce.jpg);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
 
 }
 h1{
@@ -18,3 +39,28 @@ h1{
     margin-bottom: 15px;
 }
 
+p{
+    margin: 20px;
+    color: purple;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+.paragrafo-1 {
+    color: rgb(18, 161, 161);
+}
+
+.paragrafo-2 {
+    color: brown;
+}
+
+a{
+    display: block;
+    color: rgba(0, 31, 204, 0.644);
+    text-decoration: none;
+    margin: 5px;
+    text-align: center;
+}
+
+button{
+    display: block;
+    margin: 20px auto;
+}
