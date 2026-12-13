@@ -21,7 +21,7 @@ def sobre():
     
 @app.route("/produto")
 def produto():
-    return render_template("sobre.html")
+    return render_template("produto.html")
 
 
 
