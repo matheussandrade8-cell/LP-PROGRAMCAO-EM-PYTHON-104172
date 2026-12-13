@@ -18,6 +18,10 @@ def index():
 @app.route("/sobre")
 def sobre():
     return render_template("sobre.html")
+    
+@app.route("/produto")
+def produto():
+    return render_template("sobre.html")
 
 
 
